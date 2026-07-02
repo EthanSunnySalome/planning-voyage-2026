@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning voyage — Thaïlande + Bali · Été 2026</title>
+<style>
+  :root{
+    --bkk:#2563eb; --bkk-bg:#eff6ff;
+    --samui:#0d9488; --samui-bg:#f0fdfa;
+    --bali:#db2777; --bali-bg:#fdf2f8;
+    --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --paper:#ffffff; --soft:#f9fafb;
+  }
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink);margin:0;background:#f3f4f6;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap{max-width:900px;margin:0 auto;padding:24px 18px 60px}
+  header.hero{background:linear-gradient(135deg,#0d9488 0%,#2563eb 50%,#db2777 100%);
+       color:#fff;border-radius:18px;padding:28px 26px;margin-bottom:22px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+  header.hero h1{margin:0 0 6px;font-size:1.7rem;letter-spacing:-.3px}
+  header.hero p{margin:2px 0;opacity:.95;font-size:.95rem}
+  .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+       padding:5px 11px;border-radius:999px;font-size:.82rem;font-weight:600}
+
+  h2.seg{display:flex;align-items:center;gap:10px;font-size:1.25rem;margin:34px 0 6px;padding-bottom:8px;border-bottom:3px solid}
+  h2.bkk{color:var(--bkk);border-color:var(--bkk)}
+  h2.samui{color:var(--samui);border-color:var(--samui)}
+  h2.bali{color:var(--bali);border-color:var(--bali)}
+  .segsub{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+
+  .day{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;
+       display:flex;gap:14px;align-items:flex-start}
+  .date{flex:0 0 84px;text-align:center;border-radius:10px;padding:8px 4px;font-weight:700}
+  .date .dow{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.5px;opacity:.8;font-weight:600}
+  .date .num{display:block;font-size:1.35rem;line-height:1.1}
+  .date .mon{display:block;font-size:.72rem;text-transform:uppercase;opacity:.8}
+  .d-bkk{background:var(--bkk-bg);color:var(--bkk)}
+  .d-samui{background:var(--samui-bg);color:var(--samui)}
+  .d-bali{background:var(--bali-bg);color:var(--bali)}
+  .body{flex:1;min-width:0}
+  .body h3{margin:0 0 4px;font-size:1rem}
+  .body p{margin:3px 0;font-size:.9rem}
+  .body ul{margin:6px 0 0;padding-left:18px;font-size:.9rem}
+  .body li{margin:2px 0}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:6px;margin-bottom:4px}
+  .t-move{background:#fef3c7;color:#92400e}
+  .t-in{background:#dcfce7;color:#166534}
+  .t-free{background:#e0e7ff;color:#3730a3}
+
+  .info{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0;font-size:.9rem}
+  .info b{color:var(--ink)}
+  table.flights{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:6px}
+  table.flights th,table.flights td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
+  table.flights th{background:var(--soft);font-size:.75rem;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
+  .ok{color:#059669;font-weight:700}
+  .todo{color:#d97706;font-weight:700}
+  .menu{background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:8px 0 4px;font-size:.9rem}
+  .menu h4{margin:0 0 6px;font-size:.85rem;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
+  .warn{border-left:4px solid #f59e0b;background:#fffbeb}
+  footer{margin-top:36px;text-align:center;color:var(--muted);font-size:.8rem}
+  @media (max-width:520px){.date{flex-basis:66px}header.hero h1{font-size:1.4rem}}
+  @media print{body{background:#fff}.wrap{max-width:none}.day,.menu,.info{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>🌏 Thaïlande + Bali — Été 2026</h1>
+  <p>Famille Houles · 5 personnes (Samuel, Sarah, Ethan, Sunny, Salomé)</p>
+  <p>Du <b>9 juillet</b> au <b>19 août</b> · 41 jours · Bangkok → Koh Samui → Bali</p>
+  <div class="badges">
+    <span class="badge">✈️ 4 vols réservés</span>
+    <span class="badge">🏨 Bangkok réservé</span>
+    <span class="badge">🏨 Koh Samui réservé</span>
+    <span class="badge">🏝️ Bali à réserver</span>
+  </div>
+</header>
+
+<!-- VOLS -->
+<div class="info">
+  <b>✈️ Récapitulatif des vols — tous réservés</b>
+  <table class="flights">
+    <tr><th>Date</th><th>Trajet</th><th>Horaires</th><th>Cie</th><th>Bagages</th></tr>
+    <tr><td>9 juil</td><td>Sharjah → Bangkok</td><td>22h15 → 07h50 (+1)</td><td>Air Arabia</td><td>20 kg</td></tr>
+    <tr><td>13 juil</td><td>Bangkok → Koh Samui</td><td>09h25 → 10h55</td><td>Bangkok Airways</td><td>20 kg</td></tr>
+    <tr><td>28 juil</td><td>Koh Samui → Bali</td><td>08h40 → 16h35 <span style="color:#6b7280">(escale SIN 2h25)</span></td><td>Scoot</td><td>10 kg/pers</td></tr>
+    <tr><td>19 août</td><td>Bali → Abu Dhabi</td><td>01h30 → 06h25</td><td>Etihad</td><td>20 kg</td></tr>
+  </table>
+</div>
+
+<!-- ================= BANGKOK ================= -->
+<h2 class="seg bkk">🛕 Bangkok <span style="font-weight:400;font-size:.9rem;color:var(--muted)">· 3 nuits</span></h2>
+<p class="segsub">🏨 <b>Studio at Sathorn terrace</b> (10 → 13 juil) · <span class="ok">réservé, 600 AED</span> · secteur Sathorn/riverside</p>
+
+<div class="day">
+  <div class="date d-bkk"><span class="dow">Jeu</span><span class="num">9</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-move">Départ</span>
+    <h3>Envol depuis Dubaï</h3>
+    <p>Départ <b>Sharjah 22h15</b> (Air Arabia). Vol de nuit vers Bangkok.</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bkk"><span class="dow">Ven</span><span class="num">10</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-in">Arrivée</span>
+    <h3>Arrivée en douceur</h3>
+    <p>Atterrissage <b>Bangkok 07h50</b>. Dépose bagages, repos le matin (vous serez fatigués).</p>
+    <ul>
+      <li>Fin d'après-midi : <b>Lumpini Park</b> (varans, pédalos, ombre)</li>
+      <li>Soir : <b>street food à Chinatown (Yaowarat)</b> — ou dîner tranquille près du logement si trop crevés</li>
+    </ul>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bkk"><span class="dow">Sam</span><span class="num">11</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-free">Journée de l'eau</span>
+    <h3>Le cœur de Bangkok</h3>
+    <ul>
+      <li>Matin (avant la chaleur) : <b>bateau long-tail dans les khlongs de Thonburi + Chao Phraya</b></li>
+      <li><b>Wat Arun</b> admiré depuis l'eau (on ne descend pas)</li>
+      <li>Déjeuner au bord de la rivière</li>
+      <li>🌙 <b>Soir — dîner-croisière sur le Chao Phraya</b> (~19h30-21h30) : Wat Arun et les temples illuminés depuis l'eau, buffet thaï/international + musique live. La nuit sur le fleuve, le moment « waouh » du séjour à Bangkok.<br><span style="color:var(--muted)">Budget famille (3 adultes + 2 enfants) : ~4 000-5 000 THB (~105-130 €) en gamme classique type Chao Phraya Princess ; premium (Wonderful Pearl, Saffron…) 1 400-2 000 THB/pers. Enfants -4 ans gratuits.</span></li>
+      <li><span style="color:var(--muted)">Alternative gratuite : navette-bateau vers ICONSIAM + SookSiam (marché flottant intérieur) + spectacle son-eau-lumière sur le fleuve (~18h30-20h).</span></li>
+    </ul>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bkk"><span class="dow">Dim</span><span class="num">12</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-free">Journée typique</span>
+    <h3>Combo marchés</h3>
+    <p>Excursion : <b>marché du train de Maeklong</b> (stands sur une voie ferrée active) + <b>marché flottant de Damnoen Saduak</b>. Très « carte postale », introuvable à Dubaï.</p>
+    <p style="color:var(--muted)">Bémol : ~1h30 de route chaque sens. Départ tôt conseillé.</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bkk"><span class="dow">Lun</span><span class="num">13</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-move">Vol interne</span>
+    <h3>Bangkok → Koh Samui</h3>
+    <p>Vol <b>09h25 → 10h55</b> (Bangkok Airways). Départ matinal : prévoir le trajet aéroport la veille au soir.</p>
+  </div>
+</div>
+
+<!-- ================= KOH SAMUI ================= -->
+<h2 class="seg samui">🏖️ Koh Samui <span style="font-weight:400;font-size:.9rem;color:var(--muted)">· 14 nuits</span></h2>
+<p class="segsub">🏨 <b>Replay Residence &amp; Pool Villa</b> — maison 3 ch, Bophut/Bang Rak (13 → 28 juil) · <span class="ok">réservé, 4 000 AED</span> · plage à 300 m · acompte 17 000 THB versé, solde 20 000 THB au check-in</p>
+
+<div class="day">
+  <div class="date d-samui"><span class="dow">Lun</span><span class="num">13</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-in">Installation</span>
+    <h3>Arrivée à Bophut</h3>
+    <p>Arrivée aéroport 10h55 → <b>transfert Replay</b> (à demander à l'agence : Grab interdit devant le terminal). Après-midi libre : installation, piscine, première balade à <b>Fisherman's Village</b>.</p>
+  </div>
+</div>
+
+<div class="menu">
+  <h4>Vos 13 journées à Samui — le menu validé (à répartir selon la météo et l'envie)</h4>
+  <ul>
+    <li>🚤 <b>Ang Thong Marine Park</b> — excursion bateau, LE must (journée)</li>
+    <li>🐘 <b>Sanctuaire d'éléphants éthique</b> (pickup inclus)</li>
+    <li>⛴️ <b>Koh Phangan</b> en ferry (journée voisine)</li>
+    <li>💦 <b>Cascades Na Muang</b></li>
+    <li>🍳 <b>Cours de cuisine thaïe</b> en famille</li>
+    <li>🌙 <b>Marché de nuit de Fisherman's Village</b> (le grand = vendredi soir)</li>
+    <li>🏝️ Journées plage / piscine / farniente entre les sorties</li>
+  </ul>
+  <p style="margin-top:8px;color:var(--muted)">Transport sur place : <b>pas de voiture, Grab</b>. Excursions Ang Thong + éléphants = pickup inclus. Zappé (déjà à Dubaï) : aquarium, temples.</p>
+</div>
+
+<div class="day">
+  <div class="date d-samui"><span class="dow">Mar</span><span class="num">28</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-move">Vol</span>
+    <h3>Koh Samui → Bali</h3>
+    <p>Vol <b>08h40</b> (Scoot, escale Singapour). <b>Transfert aéroport très tôt</b> à caler avec l'agence Replay. Arrivée Bali 16h35.</p>
+  </div>
+</div>
+
+<!-- ================= BALI ================= -->
+<h2 class="seg bali">🌺 Bali <span style="font-weight:400;font-size:.9rem;color:var(--muted)">· 21 nuits + vol retour</span></h2>
+<p class="segsub">🏨 <span class="todo">Logements à réserver</span> · ordre validé pour finir sur la terre ferme (pas d'île juste avant l'avion)</p>
+
+<div class="day">
+  <div class="date d-bali"><span class="dow">Mar</span><span class="num">28</span><span class="mon">Juil</span></div>
+  <div class="body"><span class="tag t-in">Arrivée + route</span>
+    <h3>Denpasar → Ubud</h3>
+    <p>Atterrissage <b>16h35</b>. <b>Chauffeur privé pré-réservé</b> (van 5 pl + bagages) → Ubud (~1h15-1h30). Arrivée ~19h, dîner, on dort à Ubud.</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bali"><span class="dow">Mar</span><span class="num">28</span><span class="mon">→ 4 août</span></div>
+  <div class="body">
+    <h3>🌴 Ubud — 7 nuits (28 juil → 4 août)</h3>
+    <ul>
+      <li>Rafting sur l'Ayung (vérifier âge mini pour Salomé)</li>
+      <li>Forêt des singes</li>
+      <li>Rizières de Tegalalang + balançoires</li>
+      <li>Cascades</li>
+      <li>Bali Safari &amp; Zoo</li>
+    </ul>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bali"><span class="dow">Mar</span><span class="num">4</span><span class="mon">Août</span></div>
+  <div class="body">
+    <h3>🐢 Gili Air — 5 nuits (4 → 9 août)</h3>
+    <p style="color:var(--muted)">Route Ubud → port + fast boat. Île sans voiture, tout à pied/vélo.</p>
+    <ul>
+      <li>Snorkeling tortues</li>
+      <li>Tour des 3 Gili en bateau</li>
+      <li>Vélo, plages, farniente</li>
+    </ul>
+    <p style="color:var(--muted)">👶 Salomé : repérer la clinique à l'arrivée + trousse de secours (médical léger sur l'île).</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bali"><span class="dow">Dim</span><span class="num">9</span><span class="mon">Août</span></div>
+  <div class="body">
+    <h3>🌊 Nusa Lembongan — 3 nuits (9 → 12 août)</h3>
+    <ul>
+      <li>Devil's Tear</li>
+      <li>Raies mantas (snorkeling)</li>
+      <li>Pont jaune + Nusa Ceningan</li>
+    </ul>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bali"><span class="dow">Mer</span><span class="num">12</span><span class="mon">Août</span></div>
+  <div class="body">
+    <h3>🏖️ Sanur — fin de séjour (12 → 18 août)</h3>
+    <p style="color:var(--muted)">Base finale, à 20 min de l'aéroport. Plage plate et sûre pour Salomé.</p>
+    <ul>
+      <li>Waterbom Bali</li>
+      <li>Excursions faciles depuis Sanur</li>
+      <li>Promenade plate le long de la mer, détente avant le retour</li>
+    </ul>
+  </div>
+</div>
+
+<div class="day warn">
+  <div class="date d-bali"><span class="dow">Mar</span><span class="num">18</span><span class="mon">Août</span></div>
+  <div class="body"><span class="tag t-move">Départ (vol de nuit)</span>
+    <h3>Dernier jour + vol retour</h3>
+    <p>⚠️ Le vol Etihad part le <b>19 août à 01h30</b> (nuit du 18 au 19). Concrètement : journée à Sanur le 18, puis <b>route aéroport vers 22h-23h le 18</b>.</p>
+    <p><b>Conseil réservation :</b> book Sanur du 12 au 18 (6 nuits) et demande une <b>late check-out / garde de chambre jusqu'au soir</b> du 18 (douche + repos des enfants avant le vol de nuit). Inutile de payer la nuit du 18 → 19, vous serez dans l'avion.</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date d-bali"><span class="dow">Mer</span><span class="num">19</span><span class="mon">Août</span></div>
+  <div class="body"><span class="tag t-in">Retour</span>
+    <h3>Bali → Abu Dhabi → Dubaï</h3>
+    <p>Vol <b>01h30 → 06h25</b> (Etihad, direct). Abu Dhabi à ~1h de route de Dubaï. 🏠</p>
+  </div>
+</div>
+
+<!-- RESTE À FAIRE -->
+<div class="info">
+  <b>✅ À finaliser (Bali)</b>
+  <ul style="margin:8px 0 0;padding-left:18px">
+    <li>Réserver les 4 logements : Ubud (7 n.) · Gili Air (5 n.) · Nusa Lembongan (3 n.) · Sanur (6 n. + late check-out)</li>
+    <li>Pré-réserver le chauffeur privé aéroport → Ubud pour le 28/07</li>
+    <li>Caler les transferts inter-îles (fast boats Bali↔Gili↔Lembongan)</li>
+    <li>Vérifier l'âge minimum rafting Ayung (Salomé, 4 ans)</li>
+    <li>e-VoA Indonésie (~35 USD/pers) · TDAC Thaïlande (72h avant l'arrivée)</li>
+    <li>Demander à l'agence Replay les 2 transferts aéroport Samui (13/07 et 28/07)</li>
+  </ul>
+</div>
+
+<footer>
+  Feuille de route générée le 2 juillet 2026 · susceptible d'évoluer avec les réservations Bali.<br>
+  Jours de semaine calculés pour 2026. Horaires = heures locales.
+</footer>
+
+</div>
+</body>
+</html>
